@@ -1,3 +1,4 @@
+from utils import find_max
 names=["Farwa","Arooj","Areej","Khansa","Zainab"]
 print(names)
 print("-------------")
@@ -13,11 +14,8 @@ names[0]="Shehzal"
 for name in names:
     print(name)
 print("-----------------------------")
-nums=[60,69,59,30,88,189,589,545435,868843,5376733,927744]
-max=nums[0]
-for num in range(len(nums)):
-    if nums[num]>max:
-        max=nums[num]
-print(f"Largest number = {max}")
+#nums=[60,69,59,30,88,189,589,545435,868843,5376733,927744]
+
+find_max([1,2,3,888,888.91,888.92])
 
 
