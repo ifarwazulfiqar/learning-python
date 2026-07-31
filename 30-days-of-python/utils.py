@@ -1,6 +1,6 @@
 def find_max(nums):
-    max = nums[0]
+    maximum = nums[0]
     for num in range(len(nums)):
-        if nums[num] > max:
-            max = nums[num]
-    print(f"Largest number = {max}")
+        if nums[num] > maximum:
+            maximum = nums[num]
+    print(f"Largest number = {maximum}")
